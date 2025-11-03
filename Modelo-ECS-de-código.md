@@ -54,11 +54,11 @@ func treat(entity: Entity) -> void:
     var comp : Component
 
     comp = EntitySystem.try_comp(entity, [SomeComponent])
-    if comp != null: 
+    if comp: 
         [SomeSystem].[some_func](entity, comp, args)
 
     comp = EntitySystem.try_comp(entity, [SomeOtherComponent])
-    if comp != null: 
+    if comp: 
         [SomeOtherSystem].[some_func](entity, comp, args)
 
 # <optional>
