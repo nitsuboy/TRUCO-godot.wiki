@@ -13,8 +13,7 @@ Estrutura interna de um modulo:
 ├── events/
 └── systems/
 ```
-- Componentes e Eventos são opcionais para um módulo
-- Todo módulo tem que ter pelo menos um sistema
+- Todo modulo tem que ter pelo menos uma pasta dessas
 
 ### Componentes
 
