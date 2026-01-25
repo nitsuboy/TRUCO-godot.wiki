@@ -102,10 +102,10 @@ padrão de código:
 ```
 class_name [CamelCaseNameSystem] extends System
 
-@static func [some_func]([args]) -> [Type]:
+static func [some_func]([args]) -> [Type]:
     [code]
 
-@static func [some_func](entity: Entity, comp: [SomeComponent], event_args: [SomeEventArgs]) -> [Type]:
+static func [some_func](entity: Entity, comp: [SomeComponent], event_args: [SomeEventArgs]) -> [Type]:
     [code]
 
 ...
