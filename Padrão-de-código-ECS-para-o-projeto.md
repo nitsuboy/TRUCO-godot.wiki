@@ -25,7 +25,7 @@ padrão de nomeclatura arquivo: `snake_case_name_component.gd`
 
 padrão de código:
 ```
-class_name [CamelCaseNameComponent] extends [Component | SomeComponent ]
+class_name [CamelCaseNameComponent] extends [Component | SomeComponent]
 
 var [data_field] : [Type]
 ...
