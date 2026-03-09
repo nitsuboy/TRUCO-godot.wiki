@@ -25,12 +25,12 @@ padrão de nomeclatura arquivo: `snake_case_name_component.gd`
 
 padrão de código:
 ```
-class_name [CamelCaseNameComponent] extends Component
+class_name [CamelCaseNameComponent] extends [Component | SomeComponent ]
 
 var [data_field] : [Type]
 ...
 ```
-- Todos os componentes tem que herdar de `Component` e apenas `Component` 
+- Todos os componentes tem que herdar de `Component` ou alguma classe que herda de `Component`
 - O Componente não pode ter nenhum método, apenas variaveis
 
 ### Eventos
